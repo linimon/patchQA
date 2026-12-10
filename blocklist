@@ -102,8 +102,7 @@
 # conf (reran 20260611)
 
 296544	ENOEXIST; two patches that need s@etc@libexec/rc@
-#290173	see conf XXX TODO
-#283538	rmacklem patch for Linux; OK to ignore
+290173	premature EOF TODO 20261120
 #278229	should be fixed 20260611 but you need to manually get two files from ~linimon/patches/
 273088	needs complete rework 20260608; controversy
 #259808	periodic; marked patch as obsolete -- see pull request
@@ -207,7 +206,7 @@
 
 # doc (NB: has never been run by itself)
 
-#287662	needs rebase; failed; sent email 20260131; redone 20260502; skipped due to "in progress"
+#287662	needs rebase; failed; sent email 20260131; no response; redone 20260502; skipped due to "in progress"
 266357	ENOEXIST; mix of doc and src
 247762	needs rebase to ... somewhere; context diff to .xml file
 219723	is this a change for doc, or for rc.d?  TODO
@@ -216,9 +215,9 @@
 
 # kern
 
-283538	two patches TODO
+#283538	rmacklem patch for Linux; OK to ignore
 281020	mix of src and ports
-275741	premature EOF; total mess
+275741	premature EOF; total mess TODO
 272901	x-gzip; will take hours (includes floating files)
 269133	ENOEXIST, but it definitely does; two patches; failed even with rebase
 263406	premature EOF but this was a completed but apparently abandoned exp-run; sent email 20260807
@@ -373,88 +372,92 @@
 144109	context diff; file no longer exists; confirmed 20260611
 
 # all 2026
-# now through 300811 20261115
+# now through 301686 20261208
 
-300809	tried to fix but could not completely; sent email
-#300746	no valid patches; context diff; should be fixed 20261116
-300710	ENOSUCHFILE
+301413	needs rebase TODO
+301412	needs rebase TODO
+301278	premature EOF TODO
+301250	needs rebase TODO
+301249	ENOSUCHFILE TODO
+301204	no valid patches TODO
+301181	premature EOF TODO
+300907	needs makepatch
+300904	did not apply; context diff; closed but submitter re-opened TODO
+300809	tried to fix but could not completely; sent email 20261116; no response as of 20261124
 300656	needs makepatch
 300649	needs rebase and makepatch
 300542	changed to ports; needs makepatch; still context diff
-#300537	did not apply; .orig removed; should be fixed 20261116
 300490	needs makepatch
-300454	ENOSUCHFILE
 300259	needs makepatch; two patches
-300174	ENOSUCHFILE
 #300076	still did not apply TODO; assigned to markj
 #300069	no valid patches; this is correct.
 #300004	no valid patches; this is correct.
 299991	needs makepatch
 #299893	no valid patches; this is correct.
-#299733	needed rebase; context diff; should be fixed 20261115
 299635	needs makepatch
-#299588	premature EOF; was actually conflict; should be fixed 20261116
 299291	applied ok manually; let des and mi sort it out; des wants it on phab TODO test case
 299224	ENOEXIST mass hrs@ TODO; giant mess
 299222	needs makepatch
 299150	needs makepatch
 299014	no valid patches; octet-stream; TODO
-299005	needs rebase, but also one commit behind; just sent mail 20261009; no response 20261108
-298922	ENOEXIST
+299005	needs rebase, but also one commit behind; just sent mail 20261009; no response 20261124
 298879	needs makepatch
-#298851	premature EOF; was whitespace; should be fixed 20261116
+298851	premature EOF; was whitespace; should be fixed 20261116; is not TODO
 298758	needs makepatch
 298748	needs makepatch
-#298563	was premature EOF; now merged, should be fixed 20261116
+298563	was premature EOF; now merged, should be fixed 20261116; is not TODO
 298462	needs makepatch
-#298418	premature EOF; now OBE 20261116
 #298316	xz file; not a patch; cannot be uploaded due to massive size; just left a note
 298279	needs makepatch
 297988	no valid patches (x-xz); TODO
-#297935	premature EOF; was 2 obsolete (but only one really) attachment plus patch; should be fixed 20261116
 #297910	no valid patches; this is correct
 #297865	unidiff; sent email 20260829; answered, but still unidiff; actually, this is a diff to an external file
 297816	ENOEXIST; two patches; first is way off, but mi@; sent mail 20261116; ignore for now
-297596	ENOEXIST (patch-Makefile); sent email 20261116
-#297420	premature EOF; should be fixed 20261116
+297596	ENOEXIST (patch-Makefile); sent email 20261116; got reply TODO
 297297	needs makepatch
-297068	ENOEXIST; new patchfile; sent email 20261117
+297068	ENOEXIST; new patchfile; sent email 20261117; no response as of 20261124
 296789	needs makepatch
-#296591	premature EOF; should be fixed
 #296544	see conf
 296417	needs makepatch
 296263	needs makepatch
 296064	all three have to be applied in sequence; TODO confirm that they really are 20260801
 295864	needs makepatch; adamw@
 295845	needs makepatch
-295838	premature EOF; out of date; sent email 20261117
 295640	premature EOF; two patches; confusing; TODO
-#295636	premature EOF; cpet; should be fixed
-#295585	ENOSUCHFILE; closed/superceded 20261120
 295222	needs makepatch
-#294456	premature EOF; told to resubmit 20261120
 294452	needs makepatch
-294243	no valid patches; failed manually too; sent email 20260427; no response as of 20260807, 20261108
-#293765	premature EOF; fixed as of 20261120
-293461	no valid patches; sent email 20261116
+294243	no valid patches; failed manually too; sent email 20260427; no response as of 20261124
+293461	needs makepatch
 293391	needs makepatch
 293319	mix of ports and src
 293225	needs makepatch
-293188	now applies but has stray patch; notified submitter 20260502; no response as of 20260807, 20261108
+293188	now applies but has stray patch; notified submitter 20260502; no response as of 20261124
 #293157	no valid patches; this is correct, the attachment was marked obsolete
 292966	needs makepatch; in addition, one entire file; dafuq?; sent email 20260625; replied but confusing
 
 # all 2025 (mostly ports)
 
+291871	needs makepatch; context diff
 291828	patch to src, not ports TODO
+290875	ENOEXIST TODO still 20261124
+290820	needs makepatch
+290791	needs makepatch
 #290653	no valid patches; this is correct
 290315	multiple; context diffs; now No Valid Patches; needs makepatch
 #290173	see conf
 290116	needs makepatch
+289860	premature EOF TODO
+289392	premature EOF TODO; still 20261124
+#289229	no valid patches; this is correct
+289215	premature EOF TODO
+288841	premature EOF TODO
+288807	premature EOF TODO
 288755	needs makepatch
 288590	no valid patches; this is git image diff TODO
+288380	did not apply TODO
 288467	3 different patches; config.in is wrong TODO
-288059	multiple; yuri@ TODO
+288038	premature EOF TODO
+288035	premature EOF TODO
 288014	needs makepatch
 287834	multiple; now premature EOF; good test case for it 20260807 TODO
 #287662	see doc
@@ -462,32 +465,40 @@
 287261	needs makepatch NOT FOUND 20261115 TODO
 287215	needs makepatch
 287051	needs makepatch
-285706	mix of src and ports
+286814	premature EOF TODO
+286429	needs rebase TODO
+285448	premature EOF TODO
 285394	needs makepatch
-#285043	see bin
+285370	needs rebase; mix of src and ports TODO
+284949	premature EOF TODO
+284909	premature EOF TODO probably just needs merge
 284709	multiple TODO
 284529	mix of src and ports; portmgr@
-284100	mix of src and ports
+284298	ENOEXIST TODO; tried to fix but failed TODO
 
 # all 2024
 
+283719	premature EOF TODO
 #283538	see kern
 #283227	tree-wide; does not match; now "In Progress"; sent email asking OBE? 20260707; replied "keep it open"
 #283083	see bin
 282797	needs makepatch
 282403	needs makepatch
 281207	needs makepatch
+281020	ENOEXIST TODO
 280599	mix of src and ports; "aq.h"; actually just ports; commenter responded; just needs makepatch
-#280339	see doc
-279864	needs makepatch
+280293	needs makepatch
+#279864	needs makepatch; already In Progress
 278790	mix of src and ports
 278781	needs makepatch; two patches
 278730	needs makepatch
 278586	needs makepatch
+278478	unable to reason TODO
 278344	needs makepatch
-278283	multiple patches TODO
+278283	multiple patches; utf-8; TODO
+278009	ENOEXIST TODO
 277911	needs makepatch
-277510	needs makepatch
+276443	premature EOF TODO
 277365	premature EOF; confusing patches; sent email 20260519; replied; said linimon is confused TODO 20260608
 276443	premature EOF; does not apply; sent email 20260519; replied but not meaninful TODO 202060608
 276415	needs makepatch; hrs@
@@ -495,23 +506,23 @@
 # all 2023
 
 #275741	see kern
-275564	ENOEXIST; sent email 20260525; no response as of 20260807
+275564	ENOEXIST; sent email 20260525; no response as of 20261120
 275304	needs makepatch
+275265	context diff; needs more work TODO
 275061	needs makepatch
-#274988	see bin
-274978	premature EOF; sent email 20260519; no response as of 20260807
+274978	premature EOF; sent email 20260519; no response as of 20261120
 #273088	see conf
 272427	premature EOF; port rename
-272203	mix of src and ports
-272030	mix of src and ports
-271668	needs makepatch
+272219	context diff; needs makepatch; TODO
+271668	context diff; needs makepatch TODO
+271013	unable to reason; confusing; TODO
 270855	needs makepatch
-270090	needs makepatch
+270576	ENOEXIST TODO
 269473	premature EOF: should be fixed 20260519; sent email 20260519; replied with confusing response TODO
 269292	needs makepatch
 269234	ENOEXIST and EOF; sent email 20260519; controversy TODO
 #269133	see kern
-269025	premature EOF; should be fixed; TODO only first patch applied?
+#269025	premature EOF; should be fixed; TODO only first patch applied?
 268961	needs makepatch
 
 # all 2022
