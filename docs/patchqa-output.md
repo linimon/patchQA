@@ -1,11 +1,8 @@
 # Interpreting patchQA output, and the 2026 run in numbers
 
-<!-- DRAFT v2 (2026-12) by GenericRikka, docs-from-runs branch.
-     Not yet proposed as a PR. Sources: doit.2026.all.out (run of
+<!-- (2026-12) by GenericRikka. Sources: doit.2026.all.out (run of
      2026-11-16), blocklist (repo copy + 20260627 snapshot), hands-on
-     reproduction logs 2026-12, bugmeister guidance.
-     v2: verdict-vs-truth distinction, cohort-relative phrasing,
-     evidence tags, reproduction runbook. -->
+     reproduction logs 2026-12, bugmeister guidance. -->
 
 ## What patchQA does
 
