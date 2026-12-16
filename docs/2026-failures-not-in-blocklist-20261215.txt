@@ -1,0 +1,27 @@
+293157	no valid patches were found.
+293765	patch did not apply.
+294007	unable to reason about patches: [Errno 2] No such file or directory: '/home/freebsd/freebsd-ports/emulators/visualboyadvance-m/files/patch-CMakeLists.txt'
+294456	patch did not apply.
+295585	unable to reason about patches: [Errno 2] No such file or directory: '/home/freebsd/freebsd-ports/devel/cpu_features/files/patch-src_hwcaps.c'
+295636	patch did not apply.
+295838	patch did not apply.
+296591	patch did not apply.
+297396	unable to reason about patches: [Errno 2] No such file or directory: '/home/freebsd/freebsd-ports/devel/xsimd/files/patch-include_xsimd_types_xsimd__vsx__register.hpp'
+297420	patch did not apply.
+297865	no valid patches were found.
+297910	no valid patches were found.
+297935	patch did not apply.
+298418	patch did not apply.
+298922	patch did not apply.
+299588	patch did not apply.
+299695	patch did not apply.
+299733	patch did not apply.
+299893	no valid patches were found.
+300004	no valid patches were found.
+300069	no valid patches were found.
+300076	patch did not apply.
+300174	unable to reason about patches: [Errno 2] No such file or directory: '/home/freebsd/freebsd-ports/misc/py-transformers/files/patch-setup.py'
+300454	unable to reason about patches: [Errno 2] No such file or directory: '/home/freebsd/freebsd-ports/www/onlyoffice-documentserver/files/ds-docservice.conf'
+300537	patch did not apply.
+300710	unable to reason about patches: [Errno 2] No such file or directory: '/home/freebsd/freebsd-ports/archivers/liblz4/files/patch-tests_test-lz4-dict.sh'
+300746	no valid patches were found.

@@ -27,9 +27,11 @@ TODO items:
  - Base System PRs prepended with e.g. "/home/mylogin/src" are not
    handled properly (see note).
  - SKIP_IF is missing the "assigned to mailing list" case.
- - Missing all documentation.
+ - Missing all documentation. (Draft started 2026-12: see
+   docs/patchqa-output.md for output interpretation and the 2026
+   run census.)   
  - Need an automated blocklist function vs. large queries (e.g. for bad
-patches).
+   patches).
 
 Note that a number of patches (especially against Base System) contain
 bogus paths.  TBD: is it easier just to ask potential committers to edit
@@ -64,6 +66,10 @@ leaving "2: other".
 Analysis: 766/(600-91) implies 90.2% coverage.  However, this statistic
 is known to decrease the older the PRs.  I have not yet quantified it.
 (Later note: this statistic is overly generous.)
+
+The results from the 20261116 run (PRs created in 2026 with patches)
+are in docs/patchqa-output.md: 1051 examined, 983 applied (93.5%),
+68 failures in four classes.
 
 This code was developed under the sponsorship of the FreeBSD Foundation
 and carries the BSD 2-clause license.
